@@ -108,7 +108,7 @@ An AI-powered quiz platform for teachers and students.
 
 **Tech**
 
-React Native • Node.js • Firebase • Firestore
+Flutter • Node.js • Firebase • Firestore
 
 ---
 
