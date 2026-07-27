@@ -4,7 +4,7 @@
 ---
 
 ## 👨‍💻 About Me
-🎓 I’m a **5th semester Software Engineering student** at the **University of Management and Technology**.  
+🎓 I’m a **6th semester Software Engineering student** at the **University of Management and Technology**.  
 💻 Passionate about **mobile app development with Flutter** and exploring **AI/ML** to create smart, impactful solutions.  
 🚀 Always looking to push boundaries by integrating technology in innovative ways.
 
