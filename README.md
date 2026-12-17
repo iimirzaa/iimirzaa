@@ -5,7 +5,7 @@
 
 # 👨‍💻 About Me
 
-🎓 **BS Software Engineering (6th Semester)**
+🎓 **BS Software Engineering (7th Semester)**
 University of Management and Technology (UMT), Lahore
 
 I build **cross-platform mobile applications** in **Flutter** and integrate them with **AI/ML** to solve real-world problems — from AI-generated quizzes to computer-vision-based safety tools.
